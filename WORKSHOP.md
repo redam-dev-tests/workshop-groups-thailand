@@ -130,7 +130,7 @@ Wire it into `/app/page.tsx`.
 ---
 
 ### Next.js — Rahul, Nitesh
-*Works on the Next.js repo. Stack: Next.js 14, TypeScript, Zod.*
+*Works on the Next.js repo. Stack: Next.js 16, TypeScript, Zod.*
 
 **Round 1**
 `/api/tasks` supports GET only. Add `PATCH /api/tasks/[id]` for partial task updates.
@@ -170,7 +170,7 @@ Identify both without running the code first. Fix them. Write tests that would h
 ---
 
 ### Laravel — Bharat, Tejas, Prahlad
-*New Laravel 11 repo. Split the work from the start — don't work sequentially.*
+*New Laravel 13 repo. Split the work from the start — don't work sequentially.*
 
 **Round 1 — Scaffold**
 Recreate the TaskFlow data model as Eloquent models with migrations:
